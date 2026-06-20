@@ -8,5 +8,5 @@
   "scripts": {
     "start": "node server.js"
   },
-  "license": "Unlicense"
+  "license": "MIT"
 }

@@ -9,5 +9,5 @@
     "serve": "npx --yes serve -l 5173 .",
     "test": "node tests/run.js && node tests/smoke.js"
   },
-  "license": "Unlicense"
+  "license": "MIT"
 }

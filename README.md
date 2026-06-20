@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/topbat/deltaops-ai-edition/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/topbat/deltaops-ai-edition/actions/workflows/ci.yml/badge.svg"></a>
-  <img alt="License: Unlicense" src="https://img.shields.io/badge/license-Unlicense-3FB68B.svg">
+  <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-3FB68B.svg">
   <img alt="Vanilla JS" src="https://img.shields.io/badge/stack-Vanilla%20JS%20%2B%20Canvas2D-2FE6C8.svg">
   <img alt="Zero deps" src="https://img.shields.io/badge/前端依赖-0-7BC950.svg">
   <img alt="Tests" src="https://img.shields.io/badge/tests-86%20passing-7BC950.svg">
@@ -31,7 +31,7 @@
 | 🔁 **零安装、永远可玩** | 纯前端、零三方依赖；联网调 LLM，断网自动降级到模板，体验不中断。 |
 | 🎯 **手感优先** | 固定 60Hz 逻辑步、对象池、视锥裁剪 —— 中端笔记本稳 60 FPS。 |
 
-**目标用户**：喜欢《三角洲行动 / 逃离塔科夫》撤离玩法、又想"开浏览器即玩"的玩家；以及想研究**游戏 AI / 程序化生成 / LLM 叙事**的开发者（代码公共领域，随便抄）。
+**目标用户**：喜欢《三角洲行动 / 逃离塔科夫》撤离玩法、又想"开浏览器即玩"的玩家；以及想研究**游戏 AI / 程序化生成 / LLM 叙事**的开发者（MIT 开源，自由取用）。
 
 **核心循环**
 
@@ -205,6 +205,6 @@ docs/                   # 8 份设计与测试文档
 
 ## 📄 许可
 
-本项目采用 **[The Unlicense](LICENSE)** —— 释入公共领域，**你可以无条件复制、修改、商用、再发布，无需署名**。
+本项目采用 **[MIT License](LICENSE)** —— 可自由复制、修改、商用、再发布，**仅需保留版权与许可声明**。
 
 > 本项目为原创玩法实现，与艺电（EA）《三角洲行动 / Delta Force》商标无关联，仅为同类玩法的 AI 技术演示。
