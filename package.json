@@ -1,0 +1,13 @@
+{
+  "name": "deltaops-ai-edition",
+  "version": "1.0.0",
+  "description": "三角洲行动 AI 版 — 浏览器 2D 俯视战术撤离射击 roguelite",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server/server.js",
+    "serve": "npx --yes serve -l 5173 .",
+    "test": "node tests/run.js && node tests/smoke.js"
+  },
+  "license": "Unlicense"
+}

@@ -1,0 +1,37 @@
+/* assets/styles.css —— 全部样式集中于此（配合严格 CSP，无内联样式）。 */
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body {
+  width: 100%;
+  height: 100%;
+  background: #050605;
+  overflow: hidden;
+  font-family: ui-monospace, "Cascadia Mono", "Consolas", monospace;
+  color: #d8e0d6;
+}
+
+#stage {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(circle at 50% 40%, #11150f 0%, #050605 70%);
+}
+
+#game {
+  image-rendering: pixelated;
+  background: #0d100e;
+  cursor: crosshair;
+  box-shadow: 0 0 0 1px #2c352d, 0 18px 60px rgba(0, 0, 0, 0.6);
+  border-radius: 2px;
+  touch-action: none;
+}
+
+.noscript {
+  position: absolute;
+  color: #E23B3B;
+  font-size: 18px;
+}

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="color-scheme" content="dark" />
+  <!-- 内容安全策略（§13）：禁内联脚本/eval，脚本与连接仅限同源 -->
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'" />
+  <title>三角洲行动 AI 版 · DeltaOps</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <div id="stage">
+    <canvas id="game" width="960" height="540" aria-label="三角洲行动 AI 版游戏画面"></canvas>
+    <noscript class="noscript">本游戏需要启用 JavaScript。</noscript>
+  </div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

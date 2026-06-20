@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="三角洲行动 AI 版 横幅">
+  <defs>
+    <linearGradient id="bbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#11160f"/>
+      <stop offset="0.6" stop-color="#0a0d0b"/>
+      <stop offset="1" stop-color="#050605"/>
+    </linearGradient>
+    <linearGradient id="bdelta" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2FE6C8"/>
+      <stop offset="1" stop-color="#15a98f"/>
+    </linearGradient>
+    <radialGradient id="vig" cx="0.3" cy="0.4" r="0.8">
+      <stop offset="0" stop-color="#16321d" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="bglow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bbg)"/>
+  <rect width="1200" height="320" fill="url(#vig)"/>
+  <g stroke="#2FE6C8" stroke-opacity="0.05" stroke-width="1">
+    <path d="M0 80H1200 M0 160H1200 M0 240H1200"/>
+    <path d="M120 0V320 M240 0V320 M360 0V320 M480 0V320 M600 0V320 M720 0V320 M840 0V320 M960 0V320 M1080 0V320"/>
+  </g>
+
+  <!-- 左侧徽标 -->
+  <g transform="translate(70,52)">
+    <circle cx="108" cy="108" r="98" fill="none" stroke="#2FE6C8" stroke-opacity="0.3" stroke-width="2"/>
+    <g stroke="#2FE6C8" stroke-width="3" stroke-linecap="round">
+      <path d="M108 18V40 M108 176V198 M18 108H40 M176 108H198"/>
+    </g>
+    <path d="M108 48 L176 178 L40 178 Z" fill="none" stroke="url(#bdelta)" stroke-width="10" stroke-linejoin="round" filter="url(#bglow)"/>
+    <path d="M108 48 L176 178 L40 178 Z" fill="#2FE6C8" fill-opacity="0.10"/>
+    <g stroke="#F2A026" stroke-width="2.5"><path d="M108 48 L108 110 M40 178 L108 110 M176 178 L108 110"/></g>
+    <g fill="#F2A026"><circle cx="108" cy="48" r="7"/><circle cx="40" cy="178" r="7"/><circle cx="176" cy="178" r="7"/></g>
+    <circle cx="108" cy="110" r="9" fill="#0d100e" stroke="#2FE6C8" stroke-width="3"/>
+  </g>
+
+  <!-- 右侧字标 -->
+  <g transform="translate(330,0)">
+    <text x="0" y="150" font-family="ui-monospace, 'Segoe UI', sans-serif" font-size="76" font-weight="800" fill="#f4f7f2">三角洲行动 <tspan fill="#2FE6C8">AI 版</tspan></text>
+    <text x="4" y="196" font-family="ui-monospace, Consolas, monospace" font-size="30" font-weight="700" fill="#8a948a" letter-spacing="6">DELTAOPS : AI EDITION</text>
+    <text x="4" y="240" font-family="ui-monospace, Consolas, monospace" font-size="20" fill="#2FE6C8">浏览器 · 2D 俯视战术撤离射击 · 四维 AI 驱动</text>
+    <g font-family="ui-monospace, Consolas, monospace" font-size="15" fill="#0d100e">
+      <rect x="4" y="262" width="150" height="26" rx="13" fill="#2FE6C8"/><text x="79" y="280" text-anchor="middle" font-weight="700">智能敌人 AI</text>
+      <rect x="164" y="262" width="132" height="26" rx="13" fill="#F2A026"/><text x="230" y="280" text-anchor="middle" font-weight="700">程序化地图</text>
+      <rect x="306" y="262" width="116" height="26" rx="13" fill="#7BC950"/><text x="364" y="280" text-anchor="middle" font-weight="700">LLM 叙事</text>
+      <rect x="432" y="262" width="132" height="26" rx="13" fill="#E9C46A"/><text x="498" y="280" text-anchor="middle" font-weight="700">自适应难度</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="三角洲行动 AI 版 Logo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141a13"/>
+      <stop offset="1" stop-color="#070907"/>
+    </linearGradient>
+    <linearGradient id="delta" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2FE6C8"/>
+      <stop offset="1" stop-color="#15a98f"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- 底板 -->
+  <rect x="8" y="8" width="240" height="240" rx="44" fill="url(#bg)" stroke="#2c352d" stroke-width="2"/>
+  <!-- 战术网格 -->
+  <g stroke="#2FE6C8" stroke-opacity="0.06" stroke-width="1">
+    <path d="M8 72H248 M8 128H248 M8 184H248 M72 8V248 M128 8V248 M184 8V248"/>
+  </g>
+
+  <!-- 瞄准环 -->
+  <circle cx="128" cy="132" r="78" fill="none" stroke="#2FE6C8" stroke-opacity="0.35" stroke-width="2"/>
+  <g stroke="#2FE6C8" stroke-width="3" stroke-linecap="round">
+    <path d="M128 40V58 M128 206V224 M36 132H54 M202 132H220"/>
+  </g>
+
+  <!-- 三角洲 Δ 主体 -->
+  <path d="M128 70 L184 176 L72 176 Z" fill="none" stroke="url(#delta)" stroke-width="9"
+        stroke-linejoin="round" filter="url(#glow)"/>
+  <path d="M128 70 L184 176 L72 176 Z" fill="#2FE6C8" fill-opacity="0.10"/>
+
+  <!-- AI 神经节点（橙）连线 -->
+  <g stroke="#F2A026" stroke-width="2.5" stroke-opacity="0.9">
+    <path d="M128 70 L128 132 M72 176 L128 132 M184 176 L128 132"/>
+  </g>
+  <g fill="#F2A026">
+    <circle cx="128" cy="70" r="6.5"/>
+    <circle cx="72" cy="176" r="6.5"/>
+    <circle cx="184" cy="176" r="6.5"/>
+  </g>
+  <circle cx="128" cy="132" r="8.5" fill="#0d100e" stroke="#2FE6C8" stroke-width="3"/>
+
+  <!-- 字标 -->
+  <text x="128" y="236" text-anchor="middle" font-family="ui-monospace, Consolas, monospace"
+        font-size="18" font-weight="700" fill="#d8e0d6" letter-spacing="3">DELTAOPS·AI</text>
+</svg>

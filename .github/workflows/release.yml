@@ -1,0 +1,38 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: 构建并发布 Release
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: 跑测试（发布前门禁）
+        run: |
+          node tests/run.js
+          node tests/smoke.js
+      - name: 打包可部署产物
+        run: |
+          mkdir -p dist
+          zip -r "dist/deltaops-${GITHUB_REF_NAME}.zip" \
+            index.html assets src server docs README.md LICENSE package.json \
+            -x "server/.env" "server/data/*"
+      - name: 创建 GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*.zip
+          generate_release_notes: true
+          body: |
+            《三角洲行动 AI 版》${{ github.ref_name }}
+
+            浏览器 2D 俯视战术撤离射击 roguelite。下载 zip 后解压，按 README 用任意静态服务器或 `node server/server.js` 运行即可。

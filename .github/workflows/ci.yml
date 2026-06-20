@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    name: 测试（逻辑 + 无头集成）
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: [ 20, 22 ]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup Node ${{ matrix.node-version }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+      - name: 语法检查（全部源码）
+        run: |
+          for f in $(find src tests server -name '*.js'); do node --check "$f"; done
+      - name: 逻辑单测
+        run: node tests/run.js
+      - name: 无头集成冒烟
+        run: node tests/smoke.js

@@ -1,0 +1,12 @@
+{
+  "name": "deltaops-server",
+  "version": "1.0.0",
+  "description": "三角洲行动 AI 版 —— 静态托管 + LLM 代理（零第三方依赖）",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "Unlicense"
+}
